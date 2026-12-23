@@ -1,0 +1,22 @@
+# Local Streamlit secrets (never push API keys to GitHub)
+.streamlit/secrets.toml
+
+# Local SQLite database & history
+history.db
+*.db
+*.sqlite3
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
