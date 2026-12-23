@@ -76,7 +76,7 @@ def ask_gemini(prompt):
         from google import genai
         client = genai.Client(api_key=api_key)
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash",
             contents=(
                 "You are CardioCare AI, a supportive educational assistant. "
                 "Explain clearly in simple language without giving a medical diagnosis. "
